@@ -1,0 +1,6 @@
+{
+  "name": "zero-to-shipped-skills",
+  "description": "Pre-built Claude Code skills for the Zero to Ship course",
+  "version": "1.0.0",
+  "author": { "name": "Ethan Stuart" }
+}
